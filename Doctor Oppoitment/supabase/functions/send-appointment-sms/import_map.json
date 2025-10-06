@@ -1,0 +1,6 @@
+{
+  "imports": {
+    "twilio": "https://esm.sh/twilio@4.14.1",
+    "std/http": "https://deno.land/std@0.168.0/http/server.ts"
+  }
+}

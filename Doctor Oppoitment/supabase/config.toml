@@ -1,0 +1,4 @@
+# Supabase CLI configuration
+
+[functions.send-appointment-sms]
+verify_jwt = true

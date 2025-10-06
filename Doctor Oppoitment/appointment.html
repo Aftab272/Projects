@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - MediCare</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="fas fa-heartbeat text-primary me-2"></i>
+                <span class="fw-bold text-primary">MediCare</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#doctors">Doctors</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-primary rounded-pill px-4 ms-lg-3" href="appointments.html">My Appointments</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Appointment Header -->
+    <section class="bg-accent text-white py-5">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-5 fw-bold mb-3">Book Your Doctor Appointment</h1>
+                    <p class="lead">Fill in the form below to schedule your appointment with our medical specialists</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4">Appointment Details</h3>
+                            <form id="appointmentForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="fullName" class="form-label">Full Name *</label>
+                                        <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label">Phone Number *</label>
+                                        <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label">Email Address *</label>
+                                        <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="dateOfBirth" class="form-label">Date of Birth</label>
+                                        <input type="date" class="form-control" id="dateOfBirth">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="gender" class="form-label">Gender</label>
+                                        <select class="form-select" id="gender">
+                                            <option selected>Select Gender</option>
+                                            <option value="male">Male</option>
+                                            <option value="female">Female</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="appointmentType" class="form-label">Appointment Type *</label>
+                                        <select class="form-select" id="appointmentType" required>
+                                            <option selected>Select Appointment Type</option>
+                                            <option value="consultation">General Consultation</option>
+                                            <option value="checkup">Health Checkup</option>
+                                            <option value="followup">Follow-up Visit</option>
+                                            <option value="emergency">Emergency</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="department" class="form-label">Department *</label>
+                                        <select class="form-select" id="department" required>
+                                            <option selected>Select Department</option>
+                                            <option value="cardiology">Cardiology</option>
+                                            <option value="neurology">Neurology</option>
+                                            <option value="orthopedics">Orthopedics</option>
+                                            <option value="pediatrics">Pediatrics</option>
+                                            <option value="dermatology">Dermatology</option>
+                                            <option value="gynecology">Gynecology</option>
+                                            <option value="ophthalmology">Ophthalmology</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="doctor" class="form-label">Preferred Doctor</label>
+                                        <select class="form-select" id="doctor">
+                                            <option selected>Any Available Doctor</option>
+                                            <option value="dr-johnson">Dr. Sarah Johnson (Cardiologist)</option>
+                                            <option value="dr-chen">Dr. Michael Chen (Neurologist)</option>
+                                            <option value="dr-wilson">Dr. Emily Wilson (Dermatologist)</option>
+                                            <option value="dr-rodriguez">Dr. James Rodriguez (Pediatrician)</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="appointmentDate" class="form-label">Preferred Date *</label>
+                                        <input type="date" class="form-control" id="appointmentDate" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="appointmentTime" class="form-label">Preferred Time *</label>
+                                        <select class="form-select" id="appointmentTime" required>
+                                            <option selected>Select Time Slot</option>
+                                            <option value="09:00">09:00 AM</option>
+                                            <option value="10:00">10:00 AM</option>
+                                            <option value="11:00">11:00 AM</option>
+                                            <option value="12:00">12:00 PM</option>
+                                            <option value="14:00">02:00 PM</option>
+                                            <option value="15:00">03:00 PM</option>
+                                            <option value="16:00">04:00 PM</option>
+                                            <option value="17:00">05:00 PM</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="symptoms" class="form-label">Describe Symptoms / Reason for Visit</label>
+                                        <textarea class="form-control" id="symptoms" rows="4" placeholder="Briefly describe your symptoms or reason for visit"></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="terms" required>
+                                            <label class="form-check-label" for="terms">
+                                                I agree to the <a href="#" class="text-primary">Terms & Conditions</a> and <a href="#" class="text-primary">Privacy Policy</a>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill">Confirm Appointment</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body p-4">
+                            <h5 class="mb-4">Appointment Summary</h5>
+                            <div class="d-flex mb-3">
+                                <div class="flex-shrink-0">
+                                    <img src="images/Dr. Sarah Johnson.jpeg" class="rounded-circle" width="70" height="70" alt="Dr. Sarah Johnson" style="object-fit: cover;">
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h6 class="mb-1">Dr. Sarah Johnson</h6>
+                                    <p class="mb-0 text-muted">Cardiologist</p>
+                                    <p class="mb-0 text-muted small">10 years experience</p>
+                                </div>
+                            </div>
+                            <div class="border-top pt-3">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Date:</span>
+                                    <strong>June 15, 2023</strong>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Time:</span>
+                                    <strong>10:00 AM</strong>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Duration:</span>
+                                    <strong>30 mins</strong>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Consultation Fee:</span>
+                                    <strong>$80</strong>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Booking Fee:</span>
+                                    <strong>$10</strong>
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between">
+                                    <span class="fw-bold">Total:</span>
+                                    <strong class="text-accent">$90</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h5 class="mb-3">Need Help?</h5>
+                            <p class="text-muted">Our support team is available 24/7 to assist you with your appointment.</p>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-phone-alt text-primary me-2"></i> +1 (123) 456-7890</li>
+                                <li class="mb-2"><i class="fas fa-envelope text-primary me-2"></i> support@medicare.com</li>
+                                <li><i class="fas fa-comment-dots text-primary me-2"></i> Live Chat</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="fas fa-heartbeat text-primary me-2 fs-3"></i>
+                        <span class="fw-bold fs-4 text-white">MediCare</span>
+                    </div>
+                    <p class="text-muted">Providing quality healthcare services with compassion and excellence since 2005.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-muted"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-muted"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-muted"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-muted"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="fw-bold mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-muted text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="index.html#services" class="text-muted text-decoration-none">Services</a></li>
+                        <li class="mb-2"><a href="index.html#doctors" class="text-muted text-decoration-none">Doctors</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Appointment</a></li>
+                        <li class="mb-2"><a href="index.html#contact" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4">Our Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">General Checkup</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Emergency Care</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Online Consultation</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Medical Counseling</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Health Check Packages</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4">Newsletter</h5>
+                    <p class="text-muted">Subscribe to our newsletter for health tips and updates.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Your Email">
+                        <button class="btn btn-primary" type="button"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="text-center text-muted">
+                <p class="mb-0">&copy; 2023 MediCare. All rights reserved. Designed with <i class="fas fa-heart text-danger"></i> for your health.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+    <script>
+        // Set min date for appointment to today
+        document.addEventListener('DOMContentLoaded', function() {
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('appointmentDate').min = today;
+            
+            // Form submission
+            document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Simple validation
+                const fullName = document.getElementById('fullName').value;
+                const phone = document.getElementById('phone').value;
+                const email = document.getElementById('email').value;
+                const appointmentDate = document.getElementById('appointmentDate').value;
+                const appointmentTime = document.getElementById('appointmentTime').value;
+                
+                if(fullName && phone && email && appointmentDate && appointmentTime) {
+                    alert('Appointment booked successfully! We will send you a confirmation shortly.');
+                    this.reset();
+                } else {
+                    alert('Please fill in all required fields.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

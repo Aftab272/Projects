@@ -1,0 +1,26 @@
+{
+  "name": "doctor-appointment-system",
+  "version": "1.0.0",
+  "description": "A doctor appointment booking system with Supabase backend",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "doctor",
+    "appointment",
+    "booking",
+    "supabase",
+    "healthcare"
+  ],
+  "author": "M Aftab Akram",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

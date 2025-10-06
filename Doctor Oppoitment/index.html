@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare - Book Your Doctor Appointment</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="fas fa-heartbeat text-primary me-2"></i>
+                <span class="fw-bold text-primary">MediCare</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#doctors">Doctors</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary rounded-pill px-4 ms-lg-3" href="appointment.html">Book Appointment</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section bg-light py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Find & Book <span class="text-accent">Doctor Appointment</span> Online</h1>
+                    <p class="lead mb-4">Discover the best doctors, clinics & hospitals near you. Book appointments online instantly with confirmed slots.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="appointment.html" class="btn btn-primary btn-lg rounded-pill px-4">Book Now</a>
+                        <a href="#doctors" class="btn btn-outline-primary btn-lg rounded-pill px-4">View Doctors</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <div class="position-relative">
+                        <img src="images/Expert healthcare.jpeg" alt="Professional Medical Consultation" class="img-fluid rounded-3 shadow" style="height: 400px; object-fit: cover;">
+                        <div class="position-absolute bottom-0 end-0 me-3 mb-3">
+                            <div class="bg-success rounded-circle p-2 d-inline-block">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <span class="ms-2 fw-bold text-white">24/7 Available</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-6 fw-bold">Our <span class="text-accent">Services</span></h2>
+                <p class="text-muted">We offer a wide range of medical services to meet your healthcare needs</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-box bg-primary bg-opacity-10 rounded-circle p-3 d-inline-block mb-4">
+                                <i class="fas fa-user-md text-primary fs-2"></i>
+                            </div>
+                            <h5 class="card-title">Expert Doctors</h5>
+                            <p class="card-text text-muted">Qualified and experienced doctors in various specialties</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-box bg-success bg-opacity-10 rounded-circle p-3 d-inline-block mb-4">
+                                <i class="fas fa-calendar-check text-success fs-2"></i>
+                            </div>
+                            <h5 class="card-title">Easy Booking</h5>
+                            <p class="card-text text-muted">Simple and fast appointment booking process</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-box bg-info bg-opacity-10 rounded-circle p-3 d-inline-block mb-4">
+                                <i class="fas fa-video text-info fs-2"></i>
+                            </div>
+                            <h5 class="card-title">Online Consultation</h5>
+                            <p class="card-text text-muted">Consult with doctors from the comfort of your home</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-box bg-accent bg-opacity-10 rounded-circle p-3 d-inline-block mb-4">
+                                <i class="fas fa-ambulance text-accent fs-2"></i>
+                            </div>
+                            <h5 class="card-title">Emergency Care</h5>
+                            <p class="card-text text-muted">24/7 emergency medical services</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-6 fw-bold">Our <span class="text-accent">Specialist Doctors</span></h2>
+                <p class="text-muted">Meet our team of qualified and experienced medical professionals</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="images/Dr. Sarah Johnson.jpeg" class="card-img-top" alt="Dr. Sarah Johnson - Cardiologist" style="height: 250px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Dr. Sarah Johnson</h5>
+                            <p class="text-muted">Cardiologist</p>
+                            <div class="d-flex justify-content-center gap-2 mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <a href="appointment.html" class="btn btn-outline-primary btn-sm rounded-pill">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="images/Dr. Michael Chen.jpeg" class="card-img-top" alt="Dr. Michael Chen - Neurologist" style="height: 250px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Dr. Michael Chen</h5>
+                            <p class="text-muted">Neurologist</p>
+                            <div class="d-flex justify-content-center gap-2 mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                            </div>
+                            <a href="appointment.html" class="btn btn-outline-primary btn-sm rounded-pill">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="images/Dr. Emily Wilson.jpeg" class="card-img-top" alt="Dr. Emily Wilson - Dermatologist" style="height: 250px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Dr. Emily Wilson</h5>
+                            <p class="text-muted">Dermatologist</p>
+                            <div class="d-flex justify-content-center gap-2 mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="far fa-star text-warning"></i>
+                            </div>
+                            <a href="appointment.html" class="btn btn-outline-primary btn-sm rounded-pill">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="images/Dr. James Rodriguez.jpeg" class="card-img-top" alt="Dr. James Rodriguez - Pediatrician" style="height: 250px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Dr. James Rodriguez</h5>
+                            <p class="text-muted">Pediatrician</p>
+                            <div class="d-flex justify-content-center gap-2 mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <a href="appointment.html" class="btn btn-outline-primary btn-sm rounded-pill">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline-primary btn-lg rounded-pill px-5">View All Doctors</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Process -->
+    <section class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-6 fw-bold">How to <span class="text-primary">Book Appointment</span></h2>
+                <p class="text-muted">Simple steps to get your medical consultation</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <div class="step-number bg-accent text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center">1</div>
+                        <h5>Search Doctor</h5>
+                        <p class="text-muted">Find your specialist by specialty or symptoms</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <div class="step-number bg-accent text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center">2</div>
+                        <h5>Check Schedule</h5>
+                        <p class="text-muted">View available dates and time slots</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <div class="step-number bg-accent text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center">3</div>
+                        <h5>Book Appointment</h5>
+                        <p class="text-muted">Select convenient time and confirm booking</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <div class="step-number bg-accent text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center">4</div>
+                        <h5>Get Reminder</h5>
+                        <p class="text-muted">Receive confirmation and appointment reminder</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-6 fw-bold">Patient <span class="text-accent">Testimonials</span></h2>
+                <p class="text-muted">What our patients say about our services</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4 text-center">
+                            <div class="d-flex gap-2 justify-content-center mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="card-text">"Booking my appointment was so easy and quick. The doctor was very professional and caring. Highly recommend this service!"</p>
+                            <div class="d-flex align-items-center justify-content-center mb-3">
+                                <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                    <i class="fas fa-user text-primary"></i>
+                                </div>
+                                <div class="text-start">
+                                    <h6 class="mb-0">Robert Johnson</h6>
+                                    <small class="text-muted">Patient</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4 text-center">
+                            <div class="d-flex gap-2 justify-content-center mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                            </div>
+                            <p class="card-text">"I was able to consult with a specialist without leaving my home. The online consultation feature is a game-changer for busy professionals."</p>
+                            <div class="d-flex align-items-center justify-content-center mb-3">
+                                <div class="bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                    <i class="fas fa-user text-success"></i>
+                                </div>
+                                <div class="text-start">
+                                    <h6 class="mb-0">Sarah Williams</h6>
+                                    <small class="text-muted">Patient</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4 text-center">
+                            <div class="d-flex gap-2 justify-content-center mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="card-text">"The emergency care service saved me during a critical situation. The response time was impressive and the care was excellent."</p>
+                            <div class="d-flex align-items-center justify-content-center mb-3">
+                                <div class="bg-info bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                    <i class="fas fa-user text-info"></i>
+                                </div>
+                                <div class="text-start">
+                                    <h6 class="mb-0">Michael Brown</h6>
+                                    <small class="text-muted">Patient</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <h2 class="display-6 fw-bold mb-4">Contact <span class="text-primary">Us</span></h2>
+                    <p class="lead mb-4">Have questions? Get in touch with us and we'll help you as soon as possible.</p>
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="icon-box bg-primary bg-opacity-10 rounded-circle p-3 me-3">
+                            <i class="fas fa-map-marker-alt text-primary"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-0">Our Location</h6>
+                            <p class="mb-0 text-muted">123 Medical Street, Health City</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="icon-box bg-success bg-opacity-10 rounded-circle p-3 me-3">
+                            <i class="fas fa-phone-alt text-success"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-0">Phone Number</h6>
+                            <p class="mb-0 text-muted">+1 (123) 456-7890</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="icon-box bg-info bg-opacity-10 rounded-circle p-3 me-3">
+                            <i class="fas fa-envelope text-info"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-0">Email Address</h6>
+                            <p class="mb-0 text-muted">info@medicare.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <form>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="name" placeholder="Enter your name">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="subject" placeholder="Enter subject">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="4" placeholder="Enter your message"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100 rounded-pill">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue text-blue pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="fas fa-heartbeat text-primary me-2 fs-3"></i>
+                        <span class="fw-bold fs-4 text-white">MediCare</span>
+                    </div>
+                    <p class="text-muted">Providing quality healthcare services with compassion and excellence since 2005.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-muted"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-muted"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-muted"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-muted"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="fw-bold mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="#services" class="text-muted text-decoration-none">Services</a></li>
+                        <li class="mb-2"><a href="#doctors" class="text-muted text-decoration-none">Doctors</a></li>
+                        <li class="mb-2"><a href="appointment.html" class="text-muted text-decoration-none">Appointment</a></li>
+                        <li class="mb-2"><a href="#contact" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4">Our Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">General Checkup</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Emergency Care</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Online Consultation</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Medical Counseling</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Health Check Packages</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4">Newsletter</h5>
+                    <p class="text-muted">Subscribe to our newsletter for health tips and updates.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Your Email">
+                        <button class="btn btn-primary" type="button"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="text-center text-muted">
+                <p class="mb-0">&copy; 2025 MediCare. All rights reserved. Designed with <i class="fas fa-heart text-danger"></i> for your health.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
